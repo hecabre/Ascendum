@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-glacier-50: #f3f8fc;
+  --color-glacier-100: #e3eff8;
+  --color-glacier-200: #c2dbf0;
+  --color-glacier-300: #97c2e5;
+  --color-glacier-400: #5ea3d7;
+  --color-glacier-500: #2f87c7;
+  --color-glacier-600: #236fa9;
+  --color-glacier-700: #1d5987;
+  --color-glacier-800: #19476a;
+  --color-glacier-900: #143753;
+  --color-glacier-950: #0f2439;
+
+  --font-poppins: "Poppins", sans-serif;
+}
